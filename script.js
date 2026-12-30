@@ -178,15 +178,32 @@ function abrirProyectoModal(key) {
 function abrirVisorPDF(ruta, titulo) {
     const modal = document.getElementById('pdf-modal');
     const frame = document.getElementById('pdf-frame');
+    const imgPreview = document.getElementById('pdf-image');
     const titleEl = document.getElementById('pdf-modal-title');
     const downloadLink = document.getElementById('pdf-download-link');
     const newtabLink = document.getElementById('pdf-newtab-link');
 
     const encodedPath = encodeURI(ruta);
-    titleEl.textContent = titulo || 'Documento PDF';
-    frame.src = encodedPath;
+    const isImage = /\.(png|jpe?g|webp|gif)$/i.test(ruta);
+
+    titleEl.textContent = titulo || 'Documento';
     downloadLink.href = encodedPath;
     newtabLink.href = encodedPath;
+
+    if (isImage && imgPreview) {
+        frame.style.display = 'none';
+        frame.src = '';
+        imgPreview.src = encodedPath;
+        imgPreview.alt = titulo || 'Certificado';
+        imgPreview.style.display = 'block';
+    } else {
+        if (imgPreview) {
+            imgPreview.style.display = 'none';
+            imgPreview.src = '';
+        }
+        frame.style.display = 'block';
+        frame.src = encodedPath;
+    }
 
     modal.classList.add('open');
     document.body.style.overflow = 'hidden';
@@ -198,6 +215,11 @@ function cerrarTodosLosModales() {
     });
     const frame = document.getElementById('pdf-frame');
     if (frame) frame.src = '';
+    const imgPreview = document.getElementById('pdf-image');
+    if (imgPreview) {
+        imgPreview.src = '';
+        imgPreview.style.display = 'none';
+    }
     document.body.style.overflow = '';
 }
 

@@ -732,10 +732,22 @@
                             </div>
                         </div>
                         <ul class="cert-list">
-                            <li><span>Cybersecurity Fundamentals</span><span class="cert-tag">Seguridad</span></li>
-                            <li><span>Network Security Fundamentals</span><span class="cert-tag">Redes</span></li>
-                            <li><span>Cloud Security Fundamentals</span><span class="cert-tag">Cloud</span></li>
-                            <li><span>Security Operations Fundamentals</span><span class="cert-tag">SecOps</span></li>
+                            <li>
+                                <span>Cybersecurity Fundamentals</span>
+                                <button type="button" class="cert-pdf-btn" onclick="abrirVisorPDF('img/PaloAlto_Cybersecurity_Fundamentals.pdf', 'Palo Alto Networks — Cybersecurity Fundamentals')"><i class="fas fa-file-pdf"></i> Ver</button>
+                            </li>
+                            <li>
+                                <span>Network Security Fundamentals</span>
+                                <button type="button" class="cert-pdf-btn" onclick="abrirVisorPDF('img/PaloAlto_Network_Security_Fundamentals.pdf', 'Palo Alto Networks — Network Security Fundamentals')"><i class="fas fa-file-pdf"></i> Ver</button>
+                            </li>
+                            <li>
+                                <span>Cloud Security Fundamentals</span>
+                                <button type="button" class="cert-pdf-btn" onclick="abrirVisorPDF('img/PaloAlto_Cloud_Security_Fundamentals.pdf', 'Palo Alto Networks — Cloud Security Fundamentals')"><i class="fas fa-file-pdf"></i> Ver</button>
+                            </li>
+                            <li>
+                                <span>Security Operations Fundamentals</span>
+                                <button type="button" class="cert-pdf-btn" onclick="abrirVisorPDF('img/PaloAlto_Security_Operations_Fundamentals.pdf', 'Palo Alto Networks — Security Operations Fundamentals')"><i class="fas fa-file-pdf"></i> Ver</button>
+                            </li>
                         </ul>
                     </article>
 
@@ -754,12 +766,14 @@
                                     <span>HCIA-Data Center Facility V2.0 Course</span>
                                     <span class="cred-id">ID: ICT20260523000012</span>
                                 </div>
+                                <button type="button" class="cert-pdf-btn" onclick="abrirVisorPDF('img/Huawei_HCIA_DataCenter_V2.jpg', 'Huawei ICT Academy — HCIA-Data Center Facility V2.0')"><i class="fas fa-certificate"></i> Ver</button>
                             </li>
                             <li>
                                 <div>
                                     <span>HCIA-IoT V3.0 Course</span>
                                     <span class="cred-id">ID: EBG20260514000358</span>
                                 </div>
+                                <button type="button" class="cert-pdf-btn" onclick="abrirVisorPDF('img/Huawei_HCIA_IoT_V3.jpg', 'Huawei ICT Academy — HCIA-IoT V3.0')"><i class="fas fa-certificate"></i> Ver</button>
                             </li>
                         </ul>
                     </article>
@@ -779,17 +793,23 @@
                                     <span>Network Virtualization Concepts</span>
                                     <span class="cred-id">Broadcom / VMware IT Academy</span>
                                 </div>
+                                <button type="button" class="cert-pdf-btn" onclick="abrirVisorPDF('img/it-academy-network-virtualization-concepts.png', 'VMware IT Academy — Network Virtualization Concepts')"><i class="fas fa-award"></i> Insignia</button>
                             </li>
                             <li>
                                 <div>
                                     <span>Cloud and Virtualization Concepts</span>
                                     <span class="cred-id">Broadcom / VMware IT Academy</span>
                                 </div>
+                                <button type="button" class="cert-pdf-btn" onclick="abrirVisorPDF('img/it-academy-cloud-and-virtualization-concepts.png', 'VMware IT Academy — Cloud and Virtualization Concepts')"><i class="fas fa-award"></i> Insignia</button>
                             </li>
                             <li>
                                 <div>
                                     <span>SD-WAN 7.2 Self-Paced</span>
-                                    <span class="cred-id">Fortinet</span>
+                                    <span class="cred-id">Fortinet · 11 hrs ISC2 CPE</span>
+                                </div>
+                                <div class="cert-btn-group">
+                                    <button type="button" class="cert-pdf-btn" onclick="abrirVisorPDF('img/Fortinet_SD_WAN_7_2.pdf', 'Fortinet — SD-WAN 7.2 Self-Paced')"><i class="fas fa-file-pdf"></i> Ver</button>
+                                    <button type="button" class="cert-pdf-btn" onclick="abrirVisorPDF('img/Fortinet_ISC2_CPE_SD_WAN.pdf', 'Fortinet / ISC2 — Constancia de Créditos CPE (SD-WAN 7.2)')"><i class="fas fa-award"></i> CPE</button>
                                 </div>
                             </li>
                         </ul>
@@ -1028,6 +1048,7 @@
             </div>
             <div class="pdf-frame-wrap">
                 <iframe id="pdf-frame" title="Visor de documento PDF"></iframe>
+                <img id="pdf-image" class="pdf-image-preview" alt="Vista previa de certificado">
             </div>
         </div>
     </div>
